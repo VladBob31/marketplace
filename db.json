@@ -1,0 +1,108 @@
+{
+	"users":[
+		{
+			"id":1,
+			"name":"Ana",
+			"surname":"Mustafenco",
+			"photo_url":"https://png.pngtree.com/png-vector/20220520/ourmid/pngtree-woman-icon-in-flat-style-consultant-woman-employee-vector-png-image_36604856.jpg",
+			"balance":1500
+		},
+		{
+			"id":2,
+			"name":"Andrei",
+			"surname":"Gritco",
+			"photo_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOuxrvcNMfGLh73uKP1QqYpKoCB0JLXiBMvA&s",
+			"balance":2500
+		},
+		{
+			"id":3,
+			"name":"Alex",
+			"surname":"Popa",
+			"photo_url":"https://img.icons8.com/3d-fluency/1200/person-male.jpg",
+			"balance":1800
+		}
+	],
+	"products":[
+		{
+			"id":1,
+			"name":"LOVE LASTS FOREVER Vinyl",
+			"description":"Destroy Lonely Exclusive Vinyl",
+			"price":500,
+			"autor_id":1,
+			"photo_url":"https://shop.destroylonely.net/cdn/shop/files/destroylonely.png?v=1725638562&width=800"
+
+		},
+		{
+			"id":2,
+			"name":"NO STYILST Vinyl",
+			"description":"Destroy Lonely Vinyl",
+			"price":600,
+			"autor_id":2,
+			"photo_url":"https://m.media-amazon.com/images/I/41bEbSkSsVL._UF1000,1000_QL80_.jpg"
+		},
+			{
+			"id":3,
+			"name":"If Looks Could Kill Vinyl",
+			"description":"Destroy Lonely Vinyl",
+			"price":500,
+			"autor_id":3,
+			"photo_url":"https://shop.destroylonely.net/cdn/shop/files/3LP.png?v=1682629904&width=800"
+		},
+			{
+			"id":4,
+			"name":"</3 MIXTAPE CD",
+			"description":"Destroy Lonely MIXTAPE",
+			"price":400,
+			"autor_id":2,
+			"photo_url":"https://shop.destroylonely.net/cdn/shop/files/UpdatedDigiCD.png?v=1758210900&width=800"
+		},
+			{
+			"id":5,
+			"name":"AfterLyfe Vinyl",
+			"description":"Yeat Vinyl",
+			"price":700,
+			"autor_id":1,
+			"photo_url":"https://m.media-amazon.com/images/I/51Z9fMljDfL._UF1000,1000_QL80_.jpg"
+		},
+			{
+			"id":6,
+			"name":"UTOPIA Vinyl",
+			"description":"Travis Scott Vinyl",
+			"price":800,
+			"autor_id":2,
+			"photo_url":"https://m.media-amazon.com/images/I/61Xl1uOjBUL._SX355_.jpg"
+		},
+			{
+			"id":7,
+			"name":"Take Care Vinyl",
+			"description":"Drake Vinyl",
+			"price":1000,
+			"autor_id":3,
+			"photo_url":"https://thesoundofvinyl.com/cdn/shop/files/SharedImage-117491.png?v=1754928965"
+		},
+			{
+			"id":8,
+			"name":"Scorpion Vinyl",
+			"description":"Drake Vinyl",
+			"price":1000,
+			"autor_id":3,
+			"photo_url":"https://shop.islandrecords.co.uk/cdn/shop/files/SharedImage-116390.png?v=1747820658"
+		},
+			{
+			"id":9,
+			"name":"Views Vinyl",
+			"description":"Drake Vinyl",
+			"price":900,
+			"autor_id":1,
+			"photo_url":"https://comebackvinyl.com/cdn/shop/files/Drake-3368_grande.jpg?v=1686244732"
+		},
+			{
+			"id":10,
+			"name":"Monster Vinyl",
+			"description":"Future Vinyl",
+			"price":800,
+			"autor_id":2,
+			"photo_url":"https://happyvalleyshop.com/cdn/shop/files/futuremonster_480x.jpg?v=1694826277"
+		}
+	]
+}
